@@ -54,3 +54,10 @@ other modules.
   them. On JDK 25 every mock-based test fails with `MockitoException` and the
   JaCoCo agent throws — an environment mismatch, not a code regression. Run
   tests on Java 21 or lower, or bump mockito/jacoco before running on 25.
+
+## Commits and PR titles
+
+Conventional-commit style, lowercase after the colon — e.g. `feat: added
+/bminfo command`. PR titles use the same style (not sentence case); a
+single-commit PR keeps its commit's title. Commit messages reference the
+PR or issue number in parentheses when one exists (`(#1070)`).
